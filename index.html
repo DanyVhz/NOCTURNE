@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="es" class="nogl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>NOCTURNE N1. Auriculares cerrados de lámina plana</title>
+    <meta
+      name="description"
+      content="N1: auriculares cerrados de lámina plana, en aluminio, cerámica y punto. Mira cómo están hechos y elige tu acabado."
+    />
+    <meta name="theme-color" content="#aaa5b3" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A181D'/%3E%3Cpath fill='%23F3F2F5' d='M16 5a11 11 0 1 0 0 22 11 11 0 0 0 0-22Zm2 2.6a8.6 8.6 0 1 1 0 17.2 8.6 8.6 0 0 1 0-17.2Z' fill-rule='evenodd'/%3E%3C/svg%3E"
+    />
+    <meta property="og:title" content="NOCTURNE N1" />
+    <meta property="og:description" content="Auriculares cerrados de lámina plana." />
+    <meta property="og:image" content="/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      document.documentElement.className = 'js';
+    </script>
+    <link rel="preload" href="/src/assets/host.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#diseno">Saltar al contenido</a>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <header class="top">
+      <a class="logo" href="#inicio" aria-label="NOCTURNE, inicio"></a>
+      <nav id="nav" aria-label="Principal">
+        <a href="#diseno">Diseño</a><a href="#sonido">Sonido</a><a href="#comodidad">Comodidad</a
+        ><a href="#ficha">Ficha</a>
+      </nav>
+      <a class="btn small" href="#acabados">Personalizar</a>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+    </header>
+    <main>
+      <section id="inicio" class="hero">
+        <picture
+          ><source media="(max-aspect-ratio:4/5)" srcset="/src/assets/hero-t.webp" />
+          <img
+            src="/src/assets/hero.webp"
+            alt="Auriculares N1 en grafito, de pie sobre un fondo gris malva"
+            width="2000"
+            height="1170"
+            fetchpriority="high" /></picture
+        ><i class="glow" aria-hidden="true"></i>
+        <div class="in">
+          <p class="name">N1</p>
+          <h1>Baja el volumen del mundo.</h1>
+          <p>Auriculares cerrados de lámina plana, en aluminio, cerámica y punto.</p>
+          <p class="cta">
+            <a class="btn" href="#acabados">Elige tu acabado</a
+            ><a class="link" href="#escucha">Prueba la diferencia</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="diseno" class="lead">
+        <h2>Hechos alrededor de una lámina que se mueve entera.</h2>
+        <p>
+          En casi todos los auriculares, una bobina empuja el centro de un cono. En los N1, un campo
+          magnético empuja toda la superficie a la vez. El resto está dibujado para sostener esa
+          lámina, protegerla y dejarla tranquila.
+        </p>
+      </section>
+      <figure class="full">
+        <img
+          src="/src/assets/lay.webp"
+          alt="Los N1 tumbados sobre una superficie malva, con una sombra larga"
+          width="1800"
+          height="1125"
+          loading="lazy"
+        />
+      </figure>
+      <section class="pair">
+        <figure class="a">
+          <img
+            src="/src/assets/plate.webp"
+            alt="Detalle de la placa torneada y el cristal ahumado"
+            width="1400"
+            height="1050"
+            loading="lazy"
+          />
+        </figure>
+        <div class="ta">
+          <h3>La placa sale de un solo bloque</h3>
+          <p>
+            Aluminio torneado con surcos concéntricos. El cristal ahumado está descentrado y deja a
+            la vista una media luna: es la firma de la casa y la zona donde se graban tus iniciales.
+          </p>
+        </div>
+        <figure class="b">
+          <img
+            src="/src/assets/band.webp"
+            alt="Detalle de la diadema: dos varillas de acero y una banda de punto"
+            width="1400"
+            height="1050"
+            loading="lazy"
+          />
+        </figure>
+        <div class="tb">
+          <h3>Dos varillas y una banda</h3>
+          <p>
+            El acero da la presión y la banda de punto reparte el peso. Entre las dos queda aire,
+            así que la cabeza no toca metal.
+          </p>
+        </div>
+      </section>
+
+      <section id="sonido" class="s3d parts" aria-label="Cómo está hecha la copa">
+        <div class="pin">
+          <h2>Por dentro</h2>
+          <p class="open-hint">Sigue bajando y la copa se abre.</p>
+          <svg class="wire" aria-hidden="true">
+            <path />
+            <circle r="3.5" />
+          </svg>
+          <div class="steps">
+            <article data-k="film">
+              <h3>Lámina</h3>
+              <p>
+                Una película con un conductor impreso. La corriente la empuja entera, no solo por el
+                centro, y por eso el sonido llega parejo de borde a borde.
+              </p>
+            </article>
+            <article data-k="mag">
+              <h3>Imanes</h3>
+              <p>
+                Dos filas de nueve barras, una a cada lado. Crean un campo uniforme y dejan pasar el
+                aire entre ellas.
+              </p>
+            </article>
+            <article data-k="shell">
+              <h3>Carcasa</h3>
+              <p>
+                Cerámica, porque es rígida y no resuena. Lo que oyes es la grabación, no la caja.
+              </p>
+            </article>
+            <article data-k="pad">
+              <h3>Almohadilla</h3>
+              <p>
+                Espuma forrada de punto. Se adapta a la cara y sella el aire, que es lo que mantiene
+                los graves en su sitio.
+              </p>
+            </article>
+          </div>
+          <div class="idx" role="group" aria-label="Piezas"></div>
+        </div>
+      </section>
+
+      <section id="escucha" class="listen">
+        <picture
+          ><source media="(max-aspect-ratio:4/5)" srcset="/src/assets/day-t.webp" />
+          <img
+            class="day"
+            src="/src/assets/day.webp"
+            alt="Los N1 en un estudio muy iluminado"
+            width="1700"
+            height="1030"
+            loading="lazy" /></picture
+        ><picture class="night"
+          ><source media="(max-aspect-ratio:4/5)" srcset="/src/assets/night-t.webp" />
+          <img src="/src/assets/night.webp" alt="" width="1700" height="1030" loading="lazy"
+        /></picture>
+        <canvas id="wave" aria-hidden="true"></canvas>
+        <div class="in">
+          <h2>Compruébalo.</h2>
+          <p>
+            Escucha una calle y ponte los N1. El sonido es una recreación hecha en tu navegador, no
+            una medición.
+          </p>
+        </div>
+        <div class="ctl">
+          <div class="seg" role="group" aria-label="Escucha">
+            <button type="button" data-on="0" aria-pressed="true">En la calle</button
+            ><button type="button" data-on="1" aria-pressed="false">Con los N1</button
+            ><i aria-hidden="true"></i>
+          </div>
+          <div class="aud">
+            <button type="button" id="snd" class="btn">Activar sonido</button
+            ><label class="vol"
+              ><span class="v">Volumen</span
+              ><input type="range" id="vol" min="0" max="100" value="50"
+            /></label>
+          </div>
+        </div>
+      </section>
+
+      <section id="comodidad" class="comfort">
+        <figure>
+          <img
+            src="/src/assets/pad.webp"
+            alt="Detalle de la almohadilla de punto"
+            width="1400"
+            height="1050"
+            loading="lazy"
+          />
+        </figure>
+        <div>
+          <h2>Para olvidarte de que los llevas</h2>
+          <dl>
+            <div>
+              <dt>El punto respira</dt>
+              <dd>No es piel sintética: no se pega ni se cuartea con el uso.</dd>
+            </div>
+            <div>
+              <dt>La copa busca el ángulo</dt>
+              <dd>Gira dentro de su anillo y se apoya igual por arriba que por abajo.</dd>
+            </div>
+            <div>
+              <dt>Se cambia a mano</dt>
+              <dd>Almohadillas, textil y banda salen sin herramientas.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="fam" aria-label="Los cuatro acabados">
+        <figure class="full">
+          <img
+            src="/src/assets/family.webp"
+            alt="Los cuatro acabados en fila: plata, arena, malva y grafito"
+            width="1900"
+            height="950"
+            loading="lazy"
+          />
+        </figure>
+        <div class="pick" role="group" aria-label="Elige un acabado para verlo en 3D">
+          <button type="button" data-f="plata">Plata</button
+          ><button type="button" data-f="arena">Arena</button
+          ><button type="button" data-f="malva">Malva</button
+          ><button type="button" data-f="grafito">Grafito</button>
+        </div>
+      </section>
+
+      <section id="acabados" class="s3d fin">
+        <img class="still" id="still" alt="" width="1120" height="960" hidden />
+        <div class="panel">
+          <h2>Los tuyos</h2>
+          <fieldset id="fins">
+            <legend>Acabado: <b id="fname">Grafito</b></legend>
+          </fieldset>
+          <p id="ftext"></p>
+          <label class="ini"
+            >Iniciales en la placa<input
+              type="text"
+              id="ini"
+              maxlength="3"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Hasta 3 letras"
+          /></label>
+          <div class="views" role="group" aria-label="Vista">
+            <button type="button" data-v="0" aria-pressed="true">Completa</button
+            ><button type="button" data-v="1" aria-pressed="false">Lateral</button
+            ><button type="button" data-v="2" aria-pressed="false">Grabado</button>
+          </div>
+          <p class="cta">
+            <button type="button" class="btn" id="shot">Guardar imagen</button
+            ><button type="button" class="link" id="share">Copiar enlace</button>
+          </p>
+          <p id="say" aria-live="polite"></p>
+        </div>
+        <p class="hint">
+          <span class="fine">Arrastra para girarlos</span
+          ><span class="coarse">Desliza para girarlos</span>
+        </p>
+      </section>
+
+      <section id="ficha" class="spec">
+        <h2>Ficha</h2>
+        <dl>
+          <div>
+            <dt>Tipo</dt>
+            <dd>Cerrados, rodean la oreja</dd>
+          </div>
+          <div>
+            <dt>Transductor</dt>
+            <dd>Lámina plana con imanes a ambos lados</dd>
+          </div>
+          <div>
+            <dt>Placa</dt>
+            <dd>Aluminio torneado, con grabado opcional</dd>
+          </div>
+          <div>
+            <dt>Carcasa</dt>
+            <dd>Cerámica</dd>
+          </div>
+          <div>
+            <dt>Diadema</dt>
+            <dd>Varilla de acero y banda de punto</dd>
+          </div>
+          <div>
+            <dt>Recambios</dt>
+            <dd>Almohadillas, textil acústico y banda</dd>
+          </div>
+          <div>
+            <dt>Medidas del diseño</dt>
+            <dd>18 × 18 × 10 cm</dd>
+          </div>
+          <div>
+            <dt>Acabados</dt>
+            <dd>Grafito, plata, malva y arena</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+    <footer>
+      <p class="big">Escucha con calma.</p>
+      <p><a class="btn light" href="#acabados">Elige tu acabado</a></p>
+      <div class="foot">
+        <a class="logo" href="#inicio" aria-label="NOCTURNE, inicio"></a>
+        <p>
+          Proyecto conceptual. NOCTURNE y N1 son ficticios y no están a la venta. Imágenes creadas
+          en 3D.
+        </p>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+    <script>
+      /* Aviso solo si se abre el código fuente con doble clic. En la web compilada no hace nada. */
+      if (location.protocol === 'file:' && document.querySelector('script[src="/src/main.js"]')) {
+        document.body.innerHTML =
+          '<p style="max-width: 32em; margin: 18vh auto; padding: 0 24px">Este archivo es el código fuente. Para ver la web, ejecuta <code>npm install</code> y <code>npm run dev</code>.</p>';
+      }
+    </script>
+  </body>
+</html>
