@@ -1,14 +1,25 @@
-# NOCTURNE N1
+<h1 align="center">NOCTURNE N1</h1>
 
-**Turn down the world.**
+<p align="center">
+  <a href="https://danyvhz.github.io/NOCTURNE/"><img src="docs/cover.jpg" alt="NOCTURNE. Turn down the world. The N1 headphones in graphite on a grey-mauve background"></a>
+</p>
 
-An interactive product page for a pair of headphones that don't exist. Scroll to take an earcup apart, hear a street fade when you put them on, then engrave your initials on your own pair in 3D.
+<p align="center">
+  An interactive product page for a pair of headphones that don't exist.<br>
+  Take an earcup apart, hear a street fade when you put them on, engrave your own in 3D.
+</p>
 
-**[Open the experience →](https://danyvhz.github.io/NOCTURNE/)** &nbsp;·&nbsp; [Jump to an engraved pair in mauve](https://danyvhz.github.io/NOCTURNE/#n1=malva.DN)
+<p align="center">
+  <a href="https://danyvhz.github.io/NOCTURNE/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cta-dark.svg"><img src="docs/cta-light.svg" width="352" alt="Open the experience"></picture></a>
+</p>
 
-[![The N1 earcup separating into its layers as the page scrolls](docs/despiece.gif)](https://danyvhz.github.io/NOCTURNE/)
+<p align="center">
+  <a href="https://danyvhz.github.io/NOCTURNE/#sonido"><img src="docs/door-apart.svg" width="250" alt="Take it apart: go to the exploded view"></a>
+  <a href="https://danyvhz.github.io/NOCTURNE/#escucha"><img src="docs/door-listen.svg" width="250" alt="Hear the difference: go to the listening scene"></a>
+  <a href="https://danyvhz.github.io/NOCTURNE/#acabados"><img src="docs/door-yours.svg" width="250" alt="Make it yours: go to the 3D configurator"></a>
+</p>
 
-<sub>Concept project. Design, 3D and development by [Daniel Navarro](https://github.com/DanyVhz). The interface is in Spanish.</sub>
+<p align="center"><sub>Concept project. Design, 3D and development by <a href="https://github.com/DanyVhz">Daniel Navarro</a>. The interface is in Spanish.</sub></p>
 
 ## The idea
 
@@ -16,33 +27,38 @@ Headphone pages tend to shout about silence. This one tries to demonstrate it. T
 
 The headline sets the tone: it arrives in a heavy weight and settles into a light one, as if someone were turning it down.
 
-![NOCTURNE landing screen with the N1 headphones on a grey-mauve background](docs/hero.jpg)
+## Take it apart
 
-## What you can do
+Scrolling opens the earcup along its axis. Diaphragm, magnets, shell and cushion come into focus one at a time while the rest fades into the background, and a thin line ties each name to its part.
 
-### Take it apart
+<a href="https://danyvhz.github.io/NOCTURNE/#sonido"><img src="docs/despiece.gif" width="100%" alt="The N1 earcup separating into its layers as the page scrolls, with each part named in turn"></a>
 
-Scrolling opens the earcup along its axis. Diaphragm, magnets, shell and cushion come into focus one at a time while the rest fades into the background, and a thin line ties each name to its part. It is the animation at the top of this page.
-
-### Hear the difference
+## Hear the difference
 
 Switch between the street and the N1. Traffic drops away, a quiet piece of music comes forward, and the waveform between the cups settles into a slow curve.
 
-| On the street                                                                             | Wearing the N1                                                             |
-| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| ![Bright scene with a noisy waveform running between the earcups](docs/listen-street.jpg) | ![Dark scene with a calm waveform between the earcups](docs/listen-n1.jpg) |
+<a href="https://danyvhz.github.io/NOCTURNE/#escucha"><img src="docs/listen.gif" width="100%" alt="Switching from the street to the N1: the scene darkens and the waveform between the earcups calms down"></a>
 
-### Make it yours
+<sub>The recording is silent. On the site, press <em>Activar sonido</em> to hear it.</sub>
+
+## Make it yours
 
 Pick one of four finishes, add up to three initials and turn the headphones around. You can save the result as a PNG or copy a link that restores your configuration.
 
-| Finish                                                                            | Engraving                                                                      |
-| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| ![Configurator showing the headphones in the mauve finish](docs/configurator.jpg) | ![Close-up of the initials DN engraved on the mauve plate](docs/engraving.jpg) |
+<a href="https://danyvhz.github.io/NOCTURNE/#acabados"><img src="docs/configurator.gif" width="100%" alt="Changing the finish, turning the headphones and engraving the initials DN on the plate"></a>
+
+Those links work from here too. Each one opens the configurator in that finish:
+
+<p>
+  <a href="https://danyvhz.github.io/NOCTURNE/#n1=grafito"><img src="docs/finish-graphite.svg" width="148" alt="Open the graphite finish"></a>
+  <a href="https://danyvhz.github.io/NOCTURNE/#n1=plata"><img src="docs/finish-silver.svg" width="148" alt="Open the silver finish"></a>
+  <a href="https://danyvhz.github.io/NOCTURNE/#n1=malva"><img src="docs/finish-mauve.svg" width="148" alt="Open the mauve finish"></a>
+  <a href="https://danyvhz.github.io/NOCTURNE/#n1=arena"><img src="docs/finish-sand.svg" width="148" alt="Open the sand finish"></a>
+</p>
 
 ![The four finishes in a row: silver, sand, mauve and graphite](docs/finishes.jpg)
 
-### On a phone
+## On a phone
 
 The exploded view turns vertical and the configurator moves below the model.
 
