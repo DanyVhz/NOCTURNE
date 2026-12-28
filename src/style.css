@@ -764,6 +764,10 @@ footer {
   margin-top: clamp(80px, 11vw, 180px);
   font-size: 15.5px;
 }
+.foot p a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
 .foot p {
   max-width: none;
   opacity: 0.8;
